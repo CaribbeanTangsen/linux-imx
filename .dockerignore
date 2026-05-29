@@ -1,0 +1,18 @@
+# Ignore Git and sourcegraph directories
+.git
+.sourcegraph
+
+# Ignore build output files and intermediate files
+*.o
+*.ko
+*.cmd
+.config
+*~
+.tmp_versions/
+vmlinux
+System.map
+
+# Ignore general docker output/temporary directories
+out/
+dist/
+build/
